@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>蓝鑫磊 - 个人简介</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+            background: #f0f4f0;
+            color: #2c3e2d;
+            line-height: 1.8;
+        }
+        nav {
+            background: #2e7d32;
+            padding: 14px 0;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.12);
+        }
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            margin: 0 20px;
+            font-size: 16px;
+            font-weight: 500;
+            padding: 6px 12px;
+            border-radius: 4px;
+            transition: background 0.2s;
+        }
+        nav a:hover { background: #1b5e20; }
+        .container {
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 0 24px;
+        }
+        .card {
+            background: #fff;
+            border-radius: 12px;
+            padding: 40px;
+            margin-bottom: 30px;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+        }
+        .hero {
+            text-align: center;
+            padding: 50px 40px 40px;
+        }
+        .hero h1 {
+            font-size: 36px;
+            color: #1b5e20;
+            margin-bottom: 8px;
+        }
+        .hero .subtitle {
+            font-size: 18px;
+            color: #558b2f;
+            margin-bottom: 24px;
+        }
+        .avatar {
+            width: 180px;
+            height: auto;
+            border-radius: 50%;
+            border: 4px solid #e8f5e9;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+        }
+        .info-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px;
+            margin-top: 10px;
+        }
+        .info-item {
+            background: #f5f9f5;
+            padding: 14px 18px;
+            border-radius: 8px;
+            border-left: 4px solid #2e7d32;
+        }
+        .info-item .label {
+            font-size: 13px;
+            color: #6b8f6b;
+        }
+        .info-item .value {
+            font-size: 16px;
+            font-weight: 600;
+            color: #1b5e20;
+        }
+        .section-title {
+            font-size: 22px;
+            color: #1b5e20;
+            border-bottom: 3px solid #a5d6a7;
+            padding-bottom: 8px;
+            margin-bottom: 18px;
+        }
+        .img-wrapper {
+            text-align: center;
+            margin: 24px 0;
+        }
+        .img-wrapper img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+        }
+        .img-wrapper .caption {
+            margin-top: 8px;
+            font-size: 13px;
+            color: #6b8f6b;
+        }
+        footer {
+            text-align: center;
+            padding: 24px;
+            color: #6b8f6b;
+            font-size: 14px;
+        }
+        @media (max-width: 600px) {
+            .info-grid { grid-template-columns: 1fr; }
+            .hero h1 { font-size: 28px; }
+            nav a { margin: 0 10px; font-size: 14px; }
+        }
+    </style>
+</head>
+<body>
+
+<nav>
+    <a href="index.html">首页</a>
+    <a href="about.html">关于我</a>
+    <a href="hobbies.html">兴趣爱好</a>
+</nav>
+
+<div class="container">
+    <div class="card hero">
+        <h1>蓝鑫磊</h1>
+        <p class="subtitle">未来的准教师 · 终身学习者</p>
+        <p style="color: #4a6b4a; max-width: 500px; margin: 0 auto;">
+            来自江西萍乡，正在努力提升专业能力，探索适合自己的学习方法。
+        </p>
+    </div>
+
+    <div class="card">
+        <h2 class="section-title">基本信息</h2>
+        <div class="info-grid">
+            <div class="info-item">
+                <div class="label">姓名</div>
+                <div class="value">蓝鑫磊</div>
+            </div>
+            <div class="info-item">
+                <div class="label">籍贯</div>
+                <div class="value">江西萍乡</div>
+            </div>
+            <div class="info-item">
+                <div class="label">职业方向</div>
+                <div class="value">教育（准教师）</div>
+            </div>
+            <div class="info-item">
+                <div class="label">爱好</div>
+                <div class="value">英文电影 · 网球</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="card">
+        <h2 class="section-title">座右铭</h2>
+        <p style="font-size: 18px; font-style: italic; color: #336633; text-align: center; padding: 10px 0;">
+            在运动中学会坚持与专注，在语言中感受世界的宽广。
+        </p>
+    </div>
+</div>
+
+<footer>
+    &copy; 2026 蓝鑫磊 &mdash; 个人简介网站
+</footer>
+
+</body>
+</html>

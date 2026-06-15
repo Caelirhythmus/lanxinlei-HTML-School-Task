@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>兴趣爱好 - 蓝鑫磊</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+            background: #f0f4f0;
+            color: #2c3e2d;
+            line-height: 1.8;
+        }
+        nav {
+            background: #2e7d32;
+            padding: 14px 0;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.12);
+        }
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            margin: 0 20px;
+            font-size: 16px;
+            font-weight: 500;
+            padding: 6px 12px;
+            border-radius: 4px;
+            transition: background 0.2s;
+        }
+        nav a:hover { background: #1b5e20; }
+        .container {
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 0 24px;
+        }
+        .card {
+            background: #fff;
+            border-radius: 12px;
+            padding: 40px;
+            margin-bottom: 30px;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+        }
+        .page-header {
+            text-align: center;
+            padding-bottom: 20px;
+        }
+        .page-header h1 {
+            font-size: 32px;
+            color: #1b5e20;
+        }
+        .page-header .breadcrumb {
+            font-size: 14px;
+            color: #6b8f6b;
+            margin-top: 4px;
+        }
+        .page-header .breadcrumb a {
+            color: #2e7d32;
+            text-decoration: none;
+        }
+        .page-header .breadcrumb a:hover {
+            text-decoration: underline;
+        }
+        .section-title {
+            font-size: 22px;
+            color: #1b5e20;
+            border-bottom: 3px solid #a5d6a7;
+            padding-bottom: 8px;
+            margin-bottom: 18px;
+        }
+        .intro-text {
+            font-size: 16px;
+            line-height: 2;
+        }
+        .intro-text p {
+            margin-bottom: 14px;
+        }
+        .hobby-card {
+            display: flex;
+            gap: 24px;
+            align-items: flex-start;
+            padding: 24px;
+            background: #f5f9f5;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            border-left: 5px solid #2e7d32;
+        }
+        .hobby-card .hobby-icon {
+            font-size: 40px;
+            flex-shrink: 0;
+            width: 56px;
+            height: 56px;
+            background: #e8f5e9;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .hobby-card .hobby-content h3 {
+            font-size: 20px;
+            color: #1b5e20;
+            margin-bottom: 6px;
+        }
+        .hobby-card .hobby-content p {
+            font-size: 15px;
+            color: #4a6b4a;
+        }
+        .img-wrapper {
+            text-align: center;
+            margin: 24px 0;
+        }
+        .img-wrapper img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+        }
+        .img-wrapper .caption {
+            margin-top: 8px;
+            font-size: 13px;
+            color: #6b8f6b;
+        }
+        .quote-block {
+            background: #e8f5e9;
+            padding: 20px 24px;
+            border-radius: 8px;
+            border-left: 5px solid #2e7d32;
+            margin: 20px 0;
+            font-style: italic;
+            color: #336633;
+        }
+        footer {
+            text-align: center;
+            padding: 24px;
+            color: #6b8f6b;
+            font-size: 14px;
+        }
+        @media (max-width: 600px) {
+            .hobby-card { flex-direction: column; gap: 12px; }
+            .card { padding: 24px; }
+            .page-header h1 { font-size: 26px; }
+            nav a { margin: 0 10px; font-size: 14px; }
+        }
+    </style>
+</head>
+<body>
+
+<nav>
+    <a href="index.html">首页</a>
+    <a href="about.html">关于我</a>
+    <a href="hobbies.html">兴趣爱好</a>
+</nav>
+
+<div class="container">
+    <div class="card">
+        <div class="page-header">
+            <h1>兴趣爱好</h1>
+            <div class="breadcrumb">
+                <a href="index.html">首页</a> / 兴趣爱好
+            </div>
+        </div>
+    </div>
+
+    <div class="card">
+        <h2 class="section-title">我的两大爱好</h2>
+        <div class="intro-text">
+            <p>
+                我的两大爱好都与"平衡"有关。它们不仅丰富了我的生活，也让我更懂得劳逸结合，
+                以更好的状态面对学习和未来的挑战。
+            </p>
+        </div>
+
+        <div class="hobby-card">
+            <div class="hobby-icon">视</div>
+            <div class="hobby-content">
+                <h3>看英文电影</h3>
+                <p>
+                    沉浸在语言环境中，感受不同文化的魅力。通过电影，我不仅提升了英语听力
+                    和口语表达能力，也领略了世界各地的风土人情和思想观念。每一部好电影
+                    都是一扇通往新世界的窗户。
+                </p>
+            </div>
+        </div>
+
+        <div class="hobby-card">
+            <div class="hobby-icon">体</div>
+            <div class="hobby-content">
+                <h3>打网球</h3>
+                <p>
+                    在运动中学会坚持与专注。每一次挥拍都是对自我的挑战，每一次奔跑
+                    都是对极限的突破。网球教会我在压力下保持冷静，在失败中寻找进步，
+                    这些品质同样适用于学习和未来的教学工作。
+                </p>
+            </div>
+        </div>
+
+        <div class="img-wrapper">
+            <img src="广告位招租.png" alt="兴趣爱好 - 平衡生活">
+            <div class="caption">在热爱中寻找平衡，在平衡中持续成长</div>
+        </div>
+
+        <div class="quote-block">
+            "两大爱好都与平衡有关 —— 在语言中感受世界的宽广，在运动中学会坚持与专注。"
+        </div>
+    </div>
+
+    <div class="card">
+        <h2 class="section-title">爱好带来的收获</h2>
+        <div class="intro-text">
+            <p>
+                这些爱好不仅仅是消遣，它们已经成为我成长过程中不可或缺的部分：
+            </p>
+            <ul style="padding-left: 20px; line-height: 2.2;">
+                <li>通过英文电影，提升了语言能力和跨文化理解力</li>
+                <li>通过网球运动，培养了坚持、专注和抗压能力</li>
+                <li>两者结合，帮助我在学习和生活之间找到平衡</li>
+                <li>这些收获也将融入到未来的教学理念中</li>
+            </ul>
+        </div>
+    </div>
+</div>
+
+<footer>
+    &copy; 2026 蓝鑫磊 &mdash; 个人简介网站
+</footer>
+
+</body>
+</html>
